@@ -1,4 +1,4 @@
-- 현재 물건 목록 페이지 구현하면서, useIntersectionObserver를 hooks폴더에 생성하였습니다.
+현재 물건 목록 페이지 구현하면서, useIntersectionObserver를 hooks폴더에 생성하였습니다.
 
 내부적으로 다음과 같이 구현되어있으며,
 ```tsx
