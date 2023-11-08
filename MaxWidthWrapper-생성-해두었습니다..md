@@ -10,6 +10,6 @@ const MaxWidthWrapper = ({ children }: { children: JSX.Element[] }) => {
 
 export default MaxWidthWrapper
 ```
-굉장히 간단한 코드지만 유용할 것 같아 domain 디렉토리 쪽에 넣어두었습니다. (나중에 한번에 min-width 를 고치는것보다 컴포넌트를 두어 한번에 고치는게 좋겠다라는 생각이들었습니다.)
+굉장히 간단한 코드지만 유용할 것 같아 domain 디렉토리 쪽에 넣어두었습니다. (나중에 한번에 max-w 를 고치는것보다 컴포넌트를 두어 한번에 고치는게 좋겠다라는 생각이들었습니다.)
 현재 450으로 px이 고정되어있지만 필요에 따라 나중에 변경 할 수도 있을 것 같습니다.
 
