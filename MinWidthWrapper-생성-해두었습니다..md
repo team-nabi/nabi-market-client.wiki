@@ -1,8 +1,8 @@
-**목적**
+### 목적
 아이템 카드나, 기타 UI 컴포넌트가 width에 따라 길어져 다소 시각적으로 불편한 현상이 일어나
 길이를 제한 하는 래퍼 컴폰넌트를 공통으로 두면 좋을것 같다고 생각했습니다.
 
-**코드**
+### 코드
 ```tsx
 const MaxWidthWrapper = ({ children }: { children: JSX.Element[] }) => {
   return <div className="max-w-[450px] mx-auto">{children}</div>
